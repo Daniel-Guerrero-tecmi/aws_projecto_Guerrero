@@ -22,6 +22,13 @@ async function getConn() {
     }
     return client;
   } catch (error) {
-    console.log('error');
+    console.log(error);
   }
+}
+
+module.exports = {
+port,
+host,
+index,
+getConn
 }
