@@ -1,4 +1,4 @@
-const { index, getConn } = require('../../config');
+const { index, getConn } = require('../../config.js');
 
 const express = require('express');
 const userRouter = express.Router();
