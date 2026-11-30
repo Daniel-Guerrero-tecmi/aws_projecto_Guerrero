@@ -10,7 +10,7 @@ const userRouter = require('./src/router/userRouter')
 
 app.use(cors());
 app.use(bodyParser.json({ "limit": "100mb" }));
-app.use(morgan('test'));
+app.use(morgan('dev'));
 
 app.all('/{*splat}', function (req, res, next) {
   res.header("Access-Control-Allow-Origin", "*");

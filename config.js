@@ -9,13 +9,13 @@ const MONGO_PASS = process.env.MONGODB_PASS;
 const MONGO_DB = process.env.MONGO_DB || 'test';
 
 const index = process.env.MONGODB_COLLECTION || 'test';
-
+console.log (port, host)
 let client = null;
 
 async function getConn() {
   try {
     if (!client) {
-      const uri = `${process.env.MONGODB_URI}`
+      const uri = `mongodb+srv://${MONGO_USER}:${MONGO_PASS}R@finalprojectawsdb.jjumh8h.mongodb.net/${MONGO_DB}?retryWrites=true&w=majority`;
       client = new MongoClient(uri);
       await client.connect();
       console.log("Connected to MongoDB")
