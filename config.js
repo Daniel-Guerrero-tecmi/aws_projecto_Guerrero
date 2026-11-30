@@ -15,7 +15,7 @@ let client = null;
 async function getConn() {
   try {
     if (!client) {
-      const uri = `mongodb+srv://${MONGO_USER}:${MONGO_PASS}R@finalprojectawsdb.jjumh8h.mongodb.net/${MONGO_DB}?retryWrites=true&w=majority`;
+      const uri = `mongodb+srv://${MONGO_USER}:${MONGO_PASS}@finalprojectawsdb.jjumh8h.mongodb.net/${MONGO_DB}?retryWrites=true&w=majority`;
       client = new MongoClient(uri);
       await client.connect();
       console.log("Connected to MongoDB")
